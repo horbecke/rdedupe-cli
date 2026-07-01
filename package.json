@@ -1,0 +1,15 @@
+{
+  "name": "rdedupe-cli",
+  "version": "0.1.0",
+  "description": "Deduplicate JSONL model responses by normalized similarity buckets.",
+  "type": "module",
+  "author": "Maja Nordin",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
