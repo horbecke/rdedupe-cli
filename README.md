@@ -8,6 +8,8 @@ node --experimental-strip-types src/cli.ts responses.jsonl --bucket 3
 
 Bucket 0 only merges exact normalized matches, and 10 is the loosest setting. `--stats` prints totals instead of clusters, and `--json` emits one JSON line per cluster.
 
+Pass `-` as the file name to read responses from stdin.
+
 ## Tests
 
 npm test
